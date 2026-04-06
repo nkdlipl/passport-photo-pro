@@ -105,6 +105,10 @@ For GitHub Actions deployment, add these repository secrets:
 
 The workflow runs unit tests on every push and pull request, then deploys to Netlify automatically from `main`.
 
+## Security
+
+See `SECURITY.md` for a practical checklist before making the repository public.
+
 ## Health Check
 
 ```bash
